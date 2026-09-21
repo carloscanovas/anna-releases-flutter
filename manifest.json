@@ -1,0 +1,9 @@
+{
+  "schema": 2,
+  "line": "flutter",
+  "channel": "stable",
+  "latest": "v0.0.0",
+  "released_at": "2026-09-21T00:00:00Z",
+  "min_supported_version": "v0.0.0",
+  "releases": []
+}
