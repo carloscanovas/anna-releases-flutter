@@ -2,8 +2,34 @@
   "schema": 2,
   "line": "flutter",
   "channel": "stable",
-  "latest": "v0.0.0",
-  "released_at": "2026-09-21T00:00:00Z",
+  "latest": "v0.2.0",
+  "released_at": "2026-12-10T06:33:18.127Z",
   "min_supported_version": "v0.0.0",
-  "releases": []
+  "releases": [
+    {
+      "version": "v0.2.0",
+      "artifacts": {
+        "pi4": {
+          "sha256": "408dd6dd279784f98ab68d03bcb5bdfde6d7b5e043a2b031f07022ab1e7eb3bf",
+          "tarball_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-pi4.tar.gz",
+          "signature_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-pi4.tar.gz.minisig",
+          "size_bytes": 46696939
+        },
+        "pi5": {
+          "sha256": "8303e8c16c8940a137abf2df7de2c20a5bbe928e15dfe6f5e44e97600523eee4",
+          "tarball_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-pi5.tar.gz",
+          "signature_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-pi5.tar.gz.minisig",
+          "size_bytes": 46601630
+        },
+        "generic": {
+          "sha256": "9f21688b98f87a4027873217403e8d406cb21695716c45bc485047602d46d8df",
+          "tarball_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-generic.tar.gz",
+          "signature_url": "https://github.com/carloscanovas/anna-releases-flutter/releases/download/v0.2.0/v0.2.0-generic.tar.gz.minisig",
+          "size_bytes": 46681130
+        }
+      },
+      "notes_url": "https://carloscanovas.github.io/anna-releases-flutter/notes/v0.2.0.md",
+      "published_at": "2026-12-10T06:33:18.127Z"
+    }
+  ]
 }
